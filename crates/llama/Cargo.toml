@@ -37,7 +37,7 @@ hypr-template = { workspace = true }
 owhisper-interface = { workspace = true }
 
 dirs = { workspace = true }
-rand = "0.9.0"
+rand = "0.9.3"
 serde_json = { workspace = true }
 
 llguidance = "1.1.0"
